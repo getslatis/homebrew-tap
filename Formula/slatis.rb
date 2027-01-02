@@ -2,22 +2,22 @@
 class Slatis < Formula
   desc "CLI of Slatis, where a team directs agents to produce software"
   homepage "https://slatis.com"
-  version "2027.1.2.015009"
+  version "2027.1.2.020126"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://slatis.com/download/2027.1.2.015009/slatis-darwin-arm64.tar.gz"
-    sha256 "39e48a3de1883004d5439508f86ac03de555298205be532b21a05e42dabe3d56"
+    url "https://slatis.com/download/2027.1.2.020126/slatis-darwin-arm64.tar.gz"
+    sha256 "49ab58c6a73b8ca8b824afacb7d194532b00c13fbb482e95ae62fe0f04875071"
   end
 
   on_linux do
     on_intel do
-      url "https://slatis.com/download/2027.1.2.015009/slatis-linux-amd64.tar.gz"
-      sha256 "5e7647dd7c17c8395526611cb7abd7e7d11c6fb847fd8bab6684ba0795f4a21c"
+      url "https://slatis.com/download/2027.1.2.020126/slatis-linux-amd64.tar.gz"
+      sha256 "79db614203ef492b67e1c29f223e53f4b79c21f23524e960bc3bb5a089eead8a"
     end
     on_arm do
-      url "https://slatis.com/download/2027.1.2.015009/slatis-linux-arm64.tar.gz"
-      sha256 "6bfe99def823f12961785eb8c2430b8e7958724a563bcddcd0373c0df3aebc3a"
+      url "https://slatis.com/download/2027.1.2.020126/slatis-linux-arm64.tar.gz"
+      sha256 "480228bf4ebbcdd8fa460e6598d6a0ea8d3d7fe34790b1d7d70598e6083bb2a6"
     end
   end
 
